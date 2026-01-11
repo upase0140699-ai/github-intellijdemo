@@ -19,7 +19,7 @@ public class ABc {
             default:
                 System.out.println("Sunday");
 
-
+//Assigmn=ment
         }
         System.out.println("Hello!!!!");
     }
